@@ -1,0 +1,47 @@
+body{
+    font-family: Arial;
+    margin:0;
+    padding:0;
+}
+
+header{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+section{
+    padding:20px;
+}
+.profile{
+    width:200px;
+    height:200px;
+    border-radius:50%;
+    object-fit:cover;
+    display:block;
+    margin:0 auto;
+}
+a{
+    background:#007bff;
+    color:white;
+    padding:10px 20px;
+    text-decoration:none;
+    border-radius:5px;
+}
+.skills li{
+    display:inline-block;
+    background:#007bff;
+    color:white;
+    padding:8px 15px;
+    margin:5px;
+    border-radius: 20px;
+    list-style: none;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align: center;
+    padding:15px;
+}
